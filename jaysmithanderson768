@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Jay Smith Anderson</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 80px;
+        }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 20px;
+        }
+        a {
+            color: #ffda79;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Website 🌍</h1>
+    <p>Hi! I'm <b>Jay Smith Anderson</b>. This is my personal website hosted free on GitHub Pages.</p>
+    <p>Feel free to reach out via email at <a href="mailto:example@email.com">example@email.com</a>.</p>
+</body>
+</html>
